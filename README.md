@@ -222,12 +222,7 @@ I enjoy solving practical problems using data, building end-to-end AI applicatio
   /> -->
 
 
-  <img
-    width="48%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RahulNair2004&theme=tokyonight"
-    alt="Repositories Per Language"
-  />
-</p>
+  
 
 ---
 
