@@ -221,6 +221,13 @@ I enjoy solving practical problems using data, building end-to-end AI applicatio
     alt="Most Commit Language"
   /> -->
 
+<p align="center">
+  <img
+    width="48%"
+    src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg"
+    alt="Repositories Per Language"
+  />
+</p>
 
   
 
