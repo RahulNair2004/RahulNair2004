@@ -51,34 +51,26 @@ My interests include:
 
 ### 🔭 Projects & Practical Work
 
-> 💳 **CredScope** – Credit Risk Prediction and ML Deployment
-> 
-> 📊 **SupplySight** – Supply Chain Analytics Dashboard
-> 
-> 🛡️ **IntruGuard** – ML-Based Intrusion Detection
-> 
-> 📜 **PoemPal** – NLP-Based Poem Analysis
-> 
-> 🧠 **GNN Query Optimization** – ML Research
-
+> 📜 **NLP-Based Poem Analyzer**  
+> ⚖️ **AI Legal Document Assistant (RAG + LLM)**  
+> 🛡️ **AI-Powered Intrusion Detection System**  
+> 📊 **Supply Chain Analytics Dashboard**  
+> 🧠 **ML-Driven Query Optimization (GNN)**
+>
 </td>
 
 <td width="50%" valign="top">
 
 ### 🌱 Currently Learning
 
-> 🐍 Advanced Python
-> 
-> 🗄️ Advanced SQL
->
-> 🤖 Machine Learning Algorithms
-> 
-> 🧠 Model Evaluation and Optimization
-> 
-> 🐳 Docker and Model Deployment
-> 
-> ⚙️ ML Engineering and MLOps Basics
-
+> 🤖 Large Language Models (LLMs)  
+> 🧩 AI Agents  
+> ☁️ AWS Cloud  
+> ⚙️ MLOps  
+> 🏗️ Data Engineering  
+> 🗄️ Advanced SQL  
+> 🧠 Deep Learning  
+> 🐍 Advanced Python & SQL 
 </td>
 </tr>
 </table>
