@@ -224,39 +224,39 @@ alt="Repositories Per Language"
 
 ---
 
+<div align="center">
+
 # 🌍 Connect With Me
 
-<p>
-
 <a href="https://linkedin.com/in/YOUR_LINKEDIN">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
+  <img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
 </a>
-
+&nbsp;
 <a href="mailto:rahul.nair0306@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
+  <img src="https://skillicons.dev/icons?i=gmail" height="45"/>
 </a>
-
+&nbsp;
 <a href="https://github.com/RahulNair2004">
-<img src="https://skillicons.dev/icons?i=github"/>
+  <img src="https://skillicons.dev/icons?i=github" height="45"/>
 </a>
-
+&nbsp;
 <a href="https://leetcode.com/rahulnair212121">
-<img src="https://assets.leetcode.com/static_assets/public/icons/favicon-32x32.png" width="45"/>
+  <img src="https://assets.leetcode.com/static_assets/public/icons/favicon-32x32.png" height="45"/>
 </a>
-
+&nbsp;
 <a href="https://www.kaggle.com/werrffwrgrv">
-<img src="https://www.vectorlogo.zone/logos/kaggle/kaggle-icon.svg" width="45"/>
+  <img src="https://www.vectorlogo.zone/logos/kaggle/kaggle-icon.svg" height="45"/>
 </a>
-
-</p>
 
 ---
 
 # 💭 Quote
 
-> *"The best way to predict the future is to invent it."*
->
-> **— Alan Kay**
+*"The best way to predict the future is to invent it."*
+
+**— Alan Kay**
+
+</div>
 
 ---
 
