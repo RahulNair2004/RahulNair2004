@@ -102,98 +102,61 @@ My interests include:
 
 # 💻 Tech Stack
 
+<div align="center">
+
 ## 👨‍💻 Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,cpp,bash"/>
-</p>
+<img src="https://skillicons.dev/icons?i=python,cpp,bash" />
 
 ---
 
 ## 📊 Data Analytics
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres"/>
-</p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres" />
 
-<div align="center">
+`📊 Microsoft Power BI` · `📗 Microsoft Excel` · `📈 Tableau`
 
-`📊 Microsoft Power BI`
-`📗 Microsoft Excel`
-`📈 Tableau`
-`📓 Jupyter Notebook`
-`🐼 Pandas`
-`🔢 NumPy`
+`📓 Jupyter Notebook` · `🐼 Pandas` · `🔢 NumPy`
 
-`📊 Matplotlib`
-`🎨 Seaborn`
-`📉 Statistical Analysis`
-`🔍 Exploratory Data Analysis`
-
-</div>
+`📊 Matplotlib` · `🎨 Seaborn` · `📉 Statistical Analysis` · `🔍 EDA`
 
 ---
 
 ## 🤖 Data Science & Machine Learning
 
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
-</p>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
 
-<div align="center">
+`🧠 Scikit-Learn` · `⚡ XGBoost` · `🌳 Random Forest`
 
-`🧠 Scikit-Learn`
-`⚡ XGBoost`
-`🌳 Random Forest`
-`📊 Classification`
-`📈 Regression`
-`🔍 Clustering`
+`📊 Classification` · `📈 Regression` · `🔍 Clustering`
 
-`⚙️ Feature Engineering`
-`📉 Model Evaluation`
-`🎯 Hyperparameter Tuning`
-`🔬 Cross Validation`
+`⚙️ Feature Engineering` · `📉 Model Evaluation`
 
-</div>
+`🎯 Hyperparameter Tuning` · `🔬 Cross Validation`
 
 ---
 
 ## ⚙️ Machine Learning Engineering
 
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,docker,aws,git,github,linux"/>
-</p>
+<img src="https://skillicons.dev/icons?i=fastapi,docker,aws,git,github,linux" />
 
-<div align="center">
+`🚀 FastAPI` · `🐳 Docker` · `☁️ AWS EC2`
 
-`🚀 FastAPI`
-`🐳 Docker`
-`☁️ AWS EC2`
-`🔐 AWS IAM`
-`🪣 AWS S3 Fundamentals`
-`📦 Model Serialization`
+`🔐 AWS IAM` · `🪣 AWS S3` · `📦 Model Serialization`
 
-`🔄 Model Deployment`
-`⚙️ ML Pipelines`
-`🔧 MLOps Fundamentals`
-
-</div>
+`🔄 Model Deployment` · `⚙️ ML Pipelines` · `🔧 MLOps`
 
 ---
 
 ## 🗄️ Databases
 
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb"/>
-</p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
 
-- PostgreSQL
-- MySQL
-- MongoDB
-- Database Design
-- Query Optimization
-- Advanced SQL
+`🐘 PostgreSQL` · `🐬 MySQL` · `🍃 MongoDB`
 
+`🗃️ Database Design` · `⚡ Query Optimization` · `SQL`
+
+</div>
 ---
 
 # 🚀 Featured Projects
