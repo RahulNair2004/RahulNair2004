@@ -157,8 +157,8 @@ My interests include:
 `🗃️ Database Design` · `⚡ Query Optimization` · `SQL`
 
 </div>
----
 
+---
 # 🚀 Featured Projects
 
 | Project | Description | Technologies | Repository |
